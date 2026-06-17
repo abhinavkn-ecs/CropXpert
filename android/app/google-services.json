@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "165220728598",
+    "project_id": "cropxpert-ee427",
+    "storage_bucket": "cropxpert-ee427.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165220728598:android:3d40b397374d31ad1d5a37",
+        "android_client_info": {
+          "package_name": "com.example.cropxpert"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfXJCTKOpllIMHBOBoj_L8sQCr2T3fwAs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

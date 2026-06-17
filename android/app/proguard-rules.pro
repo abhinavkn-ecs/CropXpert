@@ -1,0 +1,4 @@
+-dontwarn com.google.mlkit.**
+-dontwarn org.tensorflow.lite.**
+-keep class com.google.mlkit.** { *; }
+-keep class org.tensorflow.lite.** { *; }

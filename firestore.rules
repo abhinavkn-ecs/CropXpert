@@ -1,0 +1,21 @@
+rules_version = '2';
+
+// CropXpert Firestore Security Rules
+// IMPORTANT: Deploy these rules from your Firebase Console:
+//   1. Go to https://console.firebase.google.com/project/cropxpert-ee427/firestore/rules
+//   2. Paste these rules
+//   3. Click "Publish"
+//
+// These rules allow all reads and writes for now (development mode).
+// For production, restrict writes to authenticated users.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Allow all reads and writes (DEVELOPMENT ONLY)
+    // Replace with authenticated rules before production launch
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}
